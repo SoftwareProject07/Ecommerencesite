@@ -425,6 +425,7 @@ namespace Ecommerencesite.Businee_Layer.BusinessLayer
 
                               existingMedicine.ItemMedicine = updateMedicine.ItemMedicine;
                               existingMedicine.Type = updateMedicine.Type;
+                              existingMedicine.Deliverytype = updateMedicine.Deliverytype;
                               existingMedicine.MedicinesType = updateMedicine.MedicinesType;
                               existingMedicine.Discount = updateMedicine.Discount;
                               existingMedicine.STATUS = updateMedicine.STATUS;
@@ -623,7 +624,8 @@ namespace Ecommerencesite.Businee_Layer.BusinessLayer
                                                             MedicinesType = worksheet.Cells[row, 9].Value?.ToString()?.Trim() ?? "Tablet",
                                                             ItemMedicine = worksheet.Cells[row, 10].Value?.ToString()?.Trim() ?? "General",
                                                             Type = worksheet.Cells[row, 11].Value?.ToString()?.Trim() ?? "General",
-                                                            ONlyMgMEDICINE= worksheet.Cells[row, 12].Value?.ToString()?.Trim() ?? " ",
+                                                            Deliverytype = worksheet.Cells[row, 13].Value?.ToString()?.Trim() ?? "Standard",
+                                                            ONlyMgMEDICINE = worksheet.Cells[row, 12].Value?.ToString()?.Trim() ?? " ",
                                                             Image = worksheet.Cells[row, 7].Value?.ToString()?.Trim() ?? "",
 
                                                   };

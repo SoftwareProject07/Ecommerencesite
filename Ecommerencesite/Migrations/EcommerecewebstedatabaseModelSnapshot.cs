@@ -1183,6 +1183,9 @@ namespace Ecommerencesite.Migrations
 
                     NpgsqlPropertyBuilderExtensions.UseIdentityByDefaultColumn(b.Property<int>("id"));
 
+                    b.Property<string>("Deliverytype")
+                        .HasColumnType("text");
+
                     b.Property<decimal?>("Discount")
                         .HasColumnType("numeric");
 

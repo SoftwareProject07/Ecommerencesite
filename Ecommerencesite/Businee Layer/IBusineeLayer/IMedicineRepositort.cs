@@ -24,7 +24,7 @@ namespace Ecommerencesite.Businee_Layer.IBusineeLayer
                     Task<List<Medicine>> ParseMedicineExcelAsync(Stream fileStream);
 
                     Task<int> BulkInsertMedicinesAsync(List<Medicine> medicines);
-
+                    public void MasterAddDeliveryselecttype(MasterDeliveryselecttypeModel masteraddmedicine);
 
 
           }

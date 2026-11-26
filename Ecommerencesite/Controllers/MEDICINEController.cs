@@ -236,6 +236,14 @@ namespace Ecommerencesite.Controllers
 
 
 
-          }
+                    public void MasterAddDeliveryselecttype(MasterDeliveryselecttypeModel masteraddmedicine)
+                    {
+                              imedicineresp.MasterAddDeliveryselecttype(masteraddmedicine);         
+                    }
+
+
+
 
           }
+
+}

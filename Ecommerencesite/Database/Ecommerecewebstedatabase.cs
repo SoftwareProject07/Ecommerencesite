@@ -148,6 +148,7 @@ namespace Ecommerencesite.Database
 
 
                     public DbSet<ClientLicense> ClientLicenses { get; set; } // Yeh wahi table hai jisme client license ka status store hoga          
+                    public DbSet<MasterDeliveryselecttypeModel> MasterDeliveryselecttypeModels { get; set; } // Yeh wahi table hai jisme client license ka status store hoga
 
 
           }

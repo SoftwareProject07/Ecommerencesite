@@ -1138,6 +1138,22 @@ namespace Ecommerencesite.Migrations
                     b.ToTable("livenessrequestcheckmodel");
                 });
 
+            modelBuilder.Entity("Ecommerencesite.Model.MasterDeliveryselecttypeModel", b =>
+                {
+                    b.Property<int>("Deliveryselecttypeid")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("integer");
+
+                    NpgsqlPropertyBuilderExtensions.UseIdentityByDefaultColumn(b.Property<int>("Deliveryselecttypeid"));
+
+                    b.Property<string>("Deliveryselecttype")
+                        .HasColumnType("text");
+
+                    b.HasKey("Deliveryselecttypeid");
+
+                    b.ToTable("MasterDeliveryselecttypeModels");
+                });
+
             modelBuilder.Entity("Ecommerencesite.Model.Medicationgetmodel", b =>
                 {
                     b.Property<int>("Id")
@@ -1183,7 +1199,7 @@ namespace Ecommerencesite.Migrations
 
                     NpgsqlPropertyBuilderExtensions.UseIdentityByDefaultColumn(b.Property<int>("id"));
 
-                    b.Property<string>("Deliverytype")
+                    b.Property<string>("Deliveryselecttype")
                         .HasColumnType("text");
 
                     b.Property<decimal?>("Discount")

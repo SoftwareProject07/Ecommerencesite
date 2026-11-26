@@ -234,7 +234,7 @@ namespace Ecommerencesite.Controllers
                     }
 
 
-
+                    [HttpPost("MasterAddDeliveryselecttype")]
 
                     public void MasterAddDeliveryselecttype(MasterDeliveryselecttypeModel masteraddmedicine)
                     {

@@ -677,11 +677,51 @@ namespace Ecommerencesite.Businee_Layer.BusinessLayer
                               // बदलावों को सेव करें और प्रभावित रो (Rows) की संख्या रिटर्न करें
                               return await dbcontext.SaveChangesAsync();
                     }
-
+                    //MasterDeliveryselecttype
                     public void MasterAddDeliveryselecttype(MasterDeliveryselecttypeModel masteraddmedicine)
                     {
                               dbcontext.MasterDeliveryselecttypeModels.Add(masteraddmedicine);
                               dbcontext.SaveChanges();
+                    }
+
+               
+
+                    public List<MasterDeliveryselecttypeModel> GetAllMasterDeliveryselecttypes()
+                    {
+                             var list = dbcontext.MasterDeliveryselecttypeModels.ToList();
+                              return list;
+                    }
+
+                    public void UpdateMasterDeliveryselecttype(MasterDeliveryselecttypeModel updatedeliveryselecttype)
+                    {
+                             dbcontext.MasterDeliveryselecttypeModels.Update(updatedeliveryselecttype);
+                              dbcontext.SaveChanges();
+                    }
+
+                    public MasterDeliveryselecttypeModel Detailsmasterdeliveryselecttype(int id)
+                    {
+                             var details = dbcontext.MasterDeliveryselecttypeModels.FirstOrDefault(m => m.Deliveryselecttypeid == id);
+                              return details;
+                    }
+
+                    public ResponseModel DeleteMasterDeliveryselecttypeById(int id)
+                    {
+                             var masterDeliveryselecttype = dbcontext.MasterDeliveryselecttypeModels.FirstOrDefault(m => m.Deliveryselecttypeid == id);
+                              if (masterDeliveryselecttype == null)
+                              {
+                                        return new ResponseModel
+                                        {
+                                                  status = false,
+                                                  responseMessage = "Master Delivery Select Type not found"
+                                        };
+                              }
+                              dbcontext.MasterDeliveryselecttypeModels.Remove(masterDeliveryselecttype);
+                              dbcontext.SaveChanges();
+                              return new ResponseModel
+                              {
+                                        status = true,
+                                        responseMessage = "Master Delivery Select Type deleted successfully"
+                              };
                     }
           }
 }

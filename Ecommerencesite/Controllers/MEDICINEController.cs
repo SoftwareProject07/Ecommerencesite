@@ -232,7 +232,7 @@ namespace Ecommerencesite.Controllers
                                         });
                               }
                     }
-
+                    //Master Deliveryselecttype 
 
                     [HttpPost("MasterAddDeliveryselecttype")]
 
@@ -242,6 +242,26 @@ namespace Ecommerencesite.Controllers
                     }
 
 
+                    [HttpGet("GetAllMasterDeliveryselecttypes")]
+                    public List<MasterDeliveryselecttypeModel> GetAllMasterDeliveryselecttypes()
+                    {
+                              return imedicineresp.GetAllMasterDeliveryselecttypes();
+                    }
+                    [HttpPut("UpdateMasterDeliveryselecttype")]
+                    public void UpdateMasterDeliveryselecttype(MasterDeliveryselecttypeModel updatedeliveryselecttype)
+                    {
+                              imedicineresp.UpdateMasterDeliveryselecttype(updatedeliveryselecttype);
+                    }
+                    [HttpGet("Detailsmasterdeliveryselecttype")]
+                    public MasterDeliveryselecttypeModel Detailsmasterdeliveryselecttype(int id)
+                    {
+                              return imedicineresp.Detailsmasterdeliveryselecttype(id);
+                    }
+                    [HttpDelete("DeleteMasterDeliveryselecttypeById/{id}")]
+                    public ResponseModel DeleteMasterDeliveryselecttypeById(int id)
+                    {
+                              return imedicineresp.DeleteMasterDeliveryselecttypeById(id);
+                    }
 
 
           }

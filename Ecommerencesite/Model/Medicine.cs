@@ -36,7 +36,7 @@ namespace Ecommerencesite.Model
                     public string? MedicinesType { get; set; }
                     public string? ItemMedicine { get; set; }         //  medicine item               
                     public string? Type { get; set; }   = null;
-                    public string? Deliveryselecttype { get; set; } = null;  // delivery order seelct type 
+                    public string? Deliveryselecttype { get; set; }   // delivery order seelct type 
 
           }
 }

@@ -6,6 +6,6 @@ namespace Ecommerencesite.Model
           {
                     [Key]
                     public int Deliveryselecttypeid { get; set; }
-                    public string? Deliveryselecttype { get; set; } = null;  // delivery order seelct type 
+                    public string? Deliveryselecttype { get; set; }   // delivery order seelct type 
           }
 }
